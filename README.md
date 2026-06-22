@@ -16,6 +16,10 @@ This project implements a binary image classifier to detect glaucoma from fundus
 
 The dataset is downloaded automatically in the notebook via `kagglehub`. A Kaggle account and API credentials are required (see How to Run).
 
+Sample dataset
+
+![Sample input](sample_dataset.png)
+
 ## Approach
 
 | Component | Details |
@@ -50,6 +54,15 @@ True Glaucoma     3      107
 ```
 
 Results are from a single training run with random seed 42. Performance may vary slightly between runs.
+
+Training and validation loss 
+
+![Training and validation loss](output.png)
+
+
+Sample outputs: predicted labels,predicted probability of glaucoma.
+
+![Sample predictions](sample_prediction.png)
 
 ## Requirements
 

@@ -75,7 +75,7 @@ Sample outputs: predicted labels,predicted probability of glaucoma.
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/HYGD-Glaucoma-Classification.git
+   git clone https://github.com/ghadigaad/Glaucoma-Detection-EfficientNetV2M.git
    cd HYGD-Glaucoma-Classification
    ```
 
